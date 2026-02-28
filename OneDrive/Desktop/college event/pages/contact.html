@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - College Event Website</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>IT Events</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="registration.html" class="nav-link">Register</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="dark-mode-toggle" class="theme-toggle">🌙 Dark</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Contact Us</h1>
+        <p>Get in touch with us for any queries</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-container">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    
+                    <div class="info-item">
+                        <h4>📍 Address</h4>
+                        <p>Department of Information Technology<br>
+                        Vivekanandha College of Technology for Women<br>
+                        Tiruchengode, Tamil Nadu, India - 637205</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>📧 Email</h4>
+                        <p>General: <a href="mailto:events@vit.edu.in">events@vit.edu.in</a><br>
+                        Support: <a href="mailto:support@vit.edu.in">support@vit.edu.in</a><br>
+                        Director: <a href="mailto:director@vit.edu.in">director@vit.edu.in</a></p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>📱 Phone</h4>
+                        <p>Main Office: +91-9876543210<br>
+                        Admin Support: +91-9876543211<br>
+                        Event Coordinator: +91-9876543212</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>🕐 Office Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 5:00 PM<br>
+                        Saturday: 10:00 AM - 2:00 PM<br>
+                        Sunday: Closed</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>📱 Follow Us</h4>
+                        <p>
+                            <a href="#" class="social-link">Facebook</a> | 
+                            <a href="#" class="social-link">Instagram</a> | 
+                            <a href="#" class="social-link">Twitter</a> | 
+                            <a href="#" class="social-link">LinkedIn</a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form glassmorphism">
+                    <h2>Send us a Message</h2>
+                    <form id="contactForm" onsubmit="return submitContactForm(event)">
+                        <div class="form-group">
+                            <label for="contactName">Your Name <span class="required">*</span></label>
+                            <input type="text" id="contactName" name="contactName" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address <span class="required">*</span></label>
+                            <input type="email" id="contactEmail" name="contactEmail" placeholder="your@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" name="contactPhone" placeholder="10-digit mobile number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject <span class="required">*</span></label>
+                            <select id="subject" name="subject" required>
+                                <option value="">-- Select Subject --</option>
+                                <option value="registration">Registration Query</option>
+                                <option value="event">Event Information</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message <span class="required">*</span></label>
+                            <textarea id="message" name="message" placeholder="Enter your message here..." rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                    <div id="contactSuccess" class="success-message" style="display: none;">
+                        ✓ Message sent successfully! We'll get back to you soon.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Map Integration -->
+            <div class="map-container">
+                <h2>Find Us</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3907.654567890123!2d78.20576!3d11.30694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babf0b0b0b0b0b1%3A0x0!2sVivekanandha%20College%20of%20Technology%20for%20Women!5e0!3m2!1sen!2sin!4v1234567890123" 
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h4>How do I register for events?</h4>
+                    <p>You can register through our Registration page. Select your preferred events, fill in your details, and submit the form.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Is there an entry fee?</h4>
+                    <p>Yes, each event has a different entry fee mentioned on the Events page. Payment details will be provided during registration.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Will certificates be provided?</h4>
+                    <p>Yes, all participants will receive digital certificates. Winners will receive special recognition certificates.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Can I participate alone or in a team?</h4>
+                    <p>It depends on the event. Some events are individual, while others allow team participation. Refer to the event details for specifics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="registration.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: events@vit.edu.in</p>
+                    <p>Phone: +91-9876543210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Department of IT, Vivekanandha College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/contact.js"></script>
+</body>
+</html>

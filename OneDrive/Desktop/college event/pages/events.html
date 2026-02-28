@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - College Event Website</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>IT Events</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="registration.html" class="nav-link">Register</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="dark-mode-toggle" class="theme-toggle">🌙 Dark</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>College Events</h1>
+        <p>Explore our exciting technical & non-technical events</p>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events-container">
+        <div class="container">
+            <!-- Technical Events -->
+            <h2 id="technical" class="events-category">Technical Events</h2>
+            <div class="events-grid">
+                <div class="event-item glassmorphism">
+                    <div class="event-header">
+                        <h3>Web Development Challenge</h3>
+                        <span class="event-badge">Technical</span>
+                    </div>
+                    <p><strong>Date:</strong> March 15, 2026</p>
+                    <p><strong>Time:</strong> 10:00 AM - 4:00 PM</p>
+                    <p><strong>Venue:</strong> Computer Lab 1</p>
+                    <p><strong>Description:</strong> Build responsive web applications using HTML, CSS, and JavaScript. Create a fully functional website within 6 hours.</p>
+                    <p><strong>Entry Fee:</strong> ₹200</p>
+                    <p><strong>Team Size:</strong> 2-3 members</p>
+                    <div class="event-rules">
+                        <h4>Rules & Regulations:</h4>
+                        <ul>
+                            <li>Time limit is 6 hours</li>
+                            <li>Must use HTML, CSS, JavaScript only</li>
+                            <li>Frameworks allowed with prior approval</li>
+                            <li>Internet access permitted</li>
+                        </ul>
+                    </div>
+                    <p><strong>Coordinator:</strong> Dr. Smith | 📧 smith@vit.edu.in | 📱 9876543210</p>
+                    <a href="registration.html?event=web-dev" class="btn-primary">Register Now</a>
+                </div>
+
+                <div class="event-item glassmorphism">
+                    <div class="event-header">
+                        <h3>Coding Sprint</h3>
+                        <span class="event-badge">Technical</span>
+                    </div>
+                    <p><strong>Date:</strong> March 22, 2026</p>
+                    <p><strong>Time:</strong> 2:00 PM - 5:00 PM</p>
+                    <p><strong>Venue:</strong> Programming Lab</p>
+                    <p><strong>Description:</strong> Solve algorithmic problems in C++, Java, or Python. Compete for prizes and recognition.</p>
+                    <p><strong>Entry Fee:</strong> ₹150</p>
+                    <p><strong>Team Size:</strong> Individual</p>
+                    <div class="event-rules">
+                        <h4>Rules & Regulations:</h4>
+                        <ul>
+                            <li>3-hour unlimited time</li>
+                            <li>30+ problem set</li>
+                            <li>Ranking based on solve count</li>
+                        </ul>
+                    </div>
+                    <p><strong>Coordinator:</strong> Prof. John | 📧 john@vit.edu.in | 📱 9876543211</p>
+                    <a href="registration.html?event=coding-sprint" class="btn-primary">Register Now</a>
+                </div>
+
+                <div class="event-item glassmorphism">
+                    <div class="event-header">
+                        <h3>App Development Contest</h3>
+                        <span class="event-badge">Technical</span>
+                    </div>
+                    <p><strong>Date:</strong> March 29, 2026</p>
+                    <p><strong>Time:</strong> 9:00 AM - 12:00 PM</p>
+                    <p><strong>Venue:</strong> Auditorium</p>
+                    <p><strong>Description:</strong> Develop a mobile or web application on a given theme using any technology.</p>
+                    <p><strong>Entry Fee:</strong> ₹250</p>
+                    <p><strong>Team Size:</strong> 3-4 members</p>
+                    <div class="event-rules">
+                        <h4>Rules & Regulations:</h4>
+                        <ul>
+                            <li>Submission deadline: 1 week before</li>
+                            <li>Live demo required</li>
+                            <li>Original ideas encouraged</li>
+                        </ul>
+                    </div>
+                    <p><strong>Coordinator:</strong> Dr. Emily | 📧 emily@vit.edu.in | 📱 9876543212</p>
+                    <a href="registration.html?event=app-dev" class="btn-primary">Register Now</a>
+                </div>
+            </div>
+
+            <!-- Non-Technical Events -->
+            <h2 id="nontechnical" class="events-category">Non-Technical Events</h2>
+            <div class="events-grid">
+                <div class="event-item glassmorphism">
+                    <div class="event-header">
+                        <h3>Photography Competition</h3>
+                        <span class="event-badge">Non-Technical</span>
+                    </div>
+                    <p><strong>Date:</strong> April 5, 2026</p>
+                    <p><strong>Time:</strong> 4:00 PM - 6:00 PM</p>
+                    <p><strong>Venue:</strong> Main Hall</p>
+                    <p><strong>Description:</strong> Submit 5 best photographs on the theme "Campus Life". Judged on creativity and composition.</p>
+                    <p><strong>Entry Fee:</strong> ₹100</p>
+                    <p><strong>Team Size:</strong> Individual</p>
+                    <div class="event-rules">
+                        <h4>Rules & Regulations:</h4>
+                        <ul>
+                            <li>Submit 5 best photos</li>
+                            <li>Minimal editing allowed</li>
+                            <li>Theme: Campus Life</li>
+                        </ul>
+                    </div>
+                    <p><strong>Coordinator:</strong> Ms. Sarah | 📧 sarah@vit.edu.in | 📱 9876543213</p>
+                    <a href="registration.html?event=photography" class="btn-primary">Register Now</a>
+                </div>
+
+                <div class="event-item glassmorphism">
+                    <div class="event-header">
+                        <h3>Debate Competition</h3>
+                        <span class="event-badge">Non-Technical</span>
+                    </div>
+                    <p><strong>Date:</strong> April 12, 2026</p>
+                    <p><strong>Time:</strong> 10:00 AM - 1:00 PM</p>
+                    <p><strong>Venue:</strong> Seminar Hall</p>
+                    <p><strong>Description:</strong> Parliamentary debate on contemporary topics. Showcase your speaking and argumentation skills.</p>
+                    <p><strong>Entry Fee:</strong> ₹150</p>
+                    <p><strong>Team Size:</strong> 2 members</p>
+                    <div class="event-rules">
+                        <h4>Rules & Regulations:</h4>
+                        <ul>
+                            <li>Standard debate format</li>
+                            <li>10 min speaking time per team</li>
+                            <li>Random topic selection</li>
+                        </ul>
+                    </div>
+                    <p><strong>Coordinator:</strong> Prof. Michael | 📧 michael@vit.edu.in | 📱 9876543214</p>
+                    <a href="registration.html?event=debate" class="btn-primary">Register Now</a>
+                </div>
+
+                <div class="event-item glassmorphism">
+                    <div class="event-header">
+                        <h3>General Quiz</h3>
+                        <span class="event-badge">Non-Technical</span>
+                    </div>
+                    <p><strong>Date:</strong> April 19, 2026</p>
+                    <p><strong>Time:</strong> 2:00 PM - 4:00 PM</p>
+                    <p><strong>Venue:</strong> Conference Room</p>
+                    <p><strong>Description:</strong> Test your knowledge on general topics, current affairs, and technology trends.</p>
+                    <p><strong>Entry Fee:</strong> ₹75</p>
+                    <p><strong>Team Size:</strong> 1-2 members</p>
+                    <div class="event-rules">
+                        <h4>Rules & Regulations:</h4>
+                        <ul>
+                            <li>MCQ and short answer format</li>
+                            <li>No negative marking</li>
+                            <li>20 questions total</li>
+                        </ul>
+                    </div>
+                    <p><strong>Coordinator:</strong> Dr. Lisa | 📧 lisa@vit.edu.in | 📱 9876543215</p>
+                    <a href="registration.html?event=quiz" class="btn-primary">Register Now</a>
+                </div>
+            </div>
+
+            <!-- Workshops -->
+            <h2 id="workshops" class="events-category">Workshops</h2>
+            <div class="events-grid">
+                <div class="event-item glassmorphism">
+                    <div class="event-header">
+                        <h3>Web Development Bootcamp</h3>
+                        <span class="event-badge">Workshop</span>
+                    </div>
+                    <p><strong>Date:</strong> April 26-27, 2026</p>
+                    <p><strong>Time:</strong> 10:00 AM - 5:00 PM</p>
+                    <p><strong>Venue:</strong> Computer Lab</p>
+                    <p><strong>Instructor:</strong> Industry Expert from Tech Corp</p>
+                    <p><strong>Description:</strong> Learn modern web development with React and Node.js. Hands-on experience with real-world projects.</p>
+                    <p><strong>Entry Fee:</strong> ₹500</p>
+                    <p><strong>Max Participants:</strong> 50</p>
+                    <p><strong>Certificate:</strong> Yes</p>
+                    <a href="registration.html?event=web-bootcamp" class="btn-primary">Register Now</a>
+                </div>
+
+                <div class="event-item glassmorphism">
+                    <div class="event-header">
+                        <h3>AI & Machine Learning Talk</h3>
+                        <span class="event-badge">Workshop</span>
+                    </div>
+                    <p><strong>Date:</strong> May 3, 2026</p>
+                    <p><strong>Time:</strong> 3:00 PM - 5:00 PM</p>
+                    <p><strong>Venue:</strong> Main Auditorium</p>
+                    <p><strong>Speaker:</strong> Prof. David, AI Researcher</p>
+                    <p><strong>Description:</strong> Overview of AI trends, machine learning applications, and career opportunities in the field.</p>
+                    <p><strong>Entry Fee:</strong> Free</p>
+                    <p><strong>Max Participants:</strong> 200</p>
+                    <a href="registration.html?event=ai-talk" class="btn-primary">Register Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: events@vit.edu.in</p>
+                    <p>Phone: +91-9876543210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Department of IT, Vivekanandha College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/theme.js"></script>
+</body>
+</html>

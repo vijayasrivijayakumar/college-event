@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - College Event Website</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="admin-page">
+    <!-- Admin Navigation -->
+    <nav class="admin-navbar">
+        <div class="admin-nav-container">
+            <div class="admin-logo">
+                <h2>Admin Panel</h2>
+            </div>
+            <div class="admin-user">
+                <span id="adminName">Admin User</span>
+                <button onclick="logout()" class="btn-logout">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Layout -->
+    <div class="admin-wrapper">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+            <ul class="admin-menu">
+                <li><a href="#dashboard" onclick="showSection('dashboard')" class="menu-item active">📊 Dashboard</a></li>
+                <li><a href="#events" onclick="showSection('events')" class="menu-item">📅 Manage Events</a></li>
+                <li><a href="#registrations" onclick="showSection('registrations')" class="menu-item">👥 Registrations</a></li>
+                <li><a href="#results" onclick="showSection('results')" class="menu-item">🏆 Results</a></li>
+                <li><a href="#announcements" onclick="showSection('announcements')" class="menu-item">📢 Announcements</a></li>
+                <li><a href="#gallery" onclick="showSection('gallery')" class="menu-item">📸 Gallery</a></li>
+                <li><a href="#users" onclick="showSection('users')" class="menu-item">👨‍💼 Users</a></li>
+                <li><a href="#settings" onclick="showSection('settings')" class="menu-item">⚙️ Settings</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-content">
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="content-section active">
+                <h1>Dashboard</h1>
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <h3>Total Events</h3>
+                        <p class="stat-number">8</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Registrations</h3>
+                        <p class="stat-number">245</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Pending Approvals</h3>
+                        <p class="stat-number">12</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Events Completed</h3>
+                        <p class="stat-number">3</p>
+                    </div>
+                </div>
+                <div class="dashboard-charts">
+                    <div class="chart">
+                        <h3>Registration Trend</h3>
+                        <p>Chart visualization would go here</p>
+                    </div>
+                    <div class="chart">
+                        <h3>Event Participation</h3>
+                        <p>Chart visualization would go here</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Events Management Section -->
+            <section id="events" class="content-section">
+                <h1>Manage Events</h1>
+                <button onclick="openEventModal()" class="btn-primary">+ Add New Event</button>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Event Name</th>
+                            <th>Date</th>
+                            <th>Type</th>
+                            <th>Registrations</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Web Development Challenge</td>
+                            <td>March 15, 2026</td>
+                            <td>Technical</td>
+                            <td>42</td>
+                            <td><span class="badge badge-active">Active</span></td>
+                            <td>
+                                <button onclick="editEvent(1)" class="btn-small">Edit</button>
+                                <button onclick="deleteEvent(1)" class="btn-small btn-danger">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Coding Sprint</td>
+                            <td>March 22, 2026</td>
+                            <td>Technical</td>
+                            <td>67</td>
+                            <td><span class="badge badge-active">Active</span></td>
+                            <td>
+                                <button onclick="editEvent(2)" class="btn-small">Edit</button>
+                                <button onclick="deleteEvent(2)" class="btn-small btn-danger">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Photography Competition</td>
+                            <td>April 5, 2026</td>
+                            <td>Non-Technical</td>
+                            <td>28</td>
+                            <td><span class="badge badge-pending">Pending</span></td>
+                            <td>
+                                <button onclick="editEvent(3)" class="btn-small">Edit</button>
+                                <button onclick="deleteEvent(3)" class="btn-small btn-danger">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Registrations Section -->
+            <section id="registrations" class="content-section">
+                <h1>Manage Registrations</h1>
+                <div class="filter-controls">
+                    <select onchange="filterRegistrations(this.value)">
+                        <option value="">-- Filter by Status --</option>
+                        <option value="pending">Pending</option>
+                        <option value="approved">Approved</option>
+                        <option value="rejected">Rejected</option>
+                    </select>
+                </div>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Event</th>
+                            <th>Department</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Priya Sharma</td>
+                            <td>priya@gmail.com</td>
+                            <td>Web Development Challenge</td>
+                            <td>CSE</td>
+                            <td><span class="badge badge-pending">Pending</span></td>
+                            <td>
+                                <button onclick="approveRegistration(1)" class="btn-small btn-success">Approve</button>
+                                <button onclick="rejectRegistration(1)" class="btn-small btn-danger">Reject</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Rajesh Kumar</td>
+                            <td>rajesh@gmail.com</td>
+                            <td>Coding Sprint</td>
+                            <td>IT</td>
+                            <td><span class="badge badge-active">Approved</span></td>
+                            <td>
+                                <button onclick="viewDetails(1)" class="btn-small">View</button>
+                                <button onclick="downloadCertificate(1)" class="btn-small">Certificate</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Anjali Singh</td>
+                            <td>anjali@gmail.com</td>
+                            <td>Photography Competition</td>
+                            <td>ECE</td>
+                            <td><span class="badge badge-active">Approved</span></td>
+                            <td>
+                                <button onclick="viewDetails(2)" class="btn-small">View</button>
+                                <button onclick="downloadCertificate(2)" class="btn-small">Certificate</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Results Section -->
+            <section id="results" class="content-section">
+                <h1>Upload Results</h1>
+                <form onsubmit="return uploadResults(event)">
+                    <div class="form-group">
+                        <label for="resultEvent">Select Event <span class="required">*</span></label>
+                        <select id="resultEvent" required>
+                            <option value="">-- Select Event --</option>
+                            <option value="coding-sprint">Coding Sprint</option>
+                            <option value="web-dev">Web Development Challenge</option>
+                            <option value="debate">Debate Competition</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="resultFile">Upload Results File (CSV/Excel) <span class="required">*</span></label>
+                        <input type="file" id="resultFile" accept=".csv,.xlsx" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Upload Results</button>
+                </form>
+
+                <h2>Previous Results</h2>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Event</th>
+                            <th>Upload Date</th>
+                            <th>Uploaded By</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Web Development Challenge</td>
+                            <td>March 16, 2026</td>
+                            <td>Admin</td>
+                            <td>
+                                <button onclick="viewResults(1)" class="btn-small">View</button>
+                                <button onclick="downloadResults(1)" class="btn-small">Download</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Announcements Section -->
+            <section id="announcements" class="content-section">
+                <h1>Post Announcements</h1>
+                <form onsubmit="return postAnnouncement(event)">
+                    <div class="form-group">
+                        <label for="announcementTitle">Title <span class="required">*</span></label>
+                        <input type="text" id="announcementTitle" placeholder="Announcement title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="announcementContent">Content <span class="required">*</span></label>
+                        <textarea id="announcementContent" rows="6" placeholder="Announcement content" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Post Announcement</button>
+                </form>
+
+                <h2>Recent Announcements</h2>
+                <div class="announcements-list">
+                    <div class="announcement-item">
+                        <h4>Registration Extended</h4>
+                        <p>Registration deadline has been extended to March 10, 2026</p>
+                        <small>Posted: March 1, 2026</small>
+                    </div>
+                    <div class="announcement-item">
+                        <h4>Schedule Update</h4>
+                        <p>Web Development Challenge has been rescheduled to March 15</p>
+                        <small>Posted: February 28, 2026</small>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gallery Section -->
+            <section id="gallery" class="content-section">
+                <h1>Manage Gallery</h1>
+                <button onclick="openGalleryUpload()" class="btn-primary">+ Upload Images</button>
+                <div class="gallery-grid-admin">
+                    <div class="gallery-admin-item">
+                        <img src="../../assets/images/event1.jpg" alt="Event 1">
+                        <button onclick="deleteGalleryItem(1)" class="btn-delete">Delete</button>
+                    </div>
+                    <div class="gallery-admin-item">
+                        <img src="../../assets/images/event2.jpg" alt="Event 2">
+                        <button onclick="deleteGalleryItem(2)" class="btn-delete">Delete</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Users Section -->
+            <section id="users" class="content-section">
+                <h1>Manage Users</h1>
+                <button onclick="openUserModal()" class="btn-primary">+ Add New Admin</button>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Admin User</td>
+                            <td>admin@vit.edu.in</td>
+                            <td>Super Admin</td>
+                            <td><span class="badge badge-active">Active</span></td>
+                            <td>
+                                <button onclick="editUser(1)" class="btn-small">Edit</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Settings Section -->
+            <section id="settings" class="content-section">
+                <h1>Settings</h1>
+                <form onsubmit="return saveSettings(event)">
+                    <fieldset>
+                        <legend>Website Settings</legend>
+                        <div class="form-group">
+                            <label for="collegeName">College Name</label>
+                            <input type="text" id="collegeName" value="Vivekanandha College of Technology for Women">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Contact Email</label>
+                            <input type="email" id="contactEmail" value="events@vit.edu.in">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">Contact Phone</label>
+                            <input type="tel" id="contactPhone" value="+91-9876543210">
+                        </div>
+                    </fieldset>
+                    <button type="submit" class="btn-primary">Save Settings</button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Department of IT, Vivekanandha College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/theme.js"></script>
+    <script src="../../js/admin-dashboard.js"></script>
+</body>
+</html>

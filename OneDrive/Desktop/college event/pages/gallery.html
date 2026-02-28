@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - College Event Website</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>IT Events</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="registration.html" class="nav-link">Register</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="dark-mode-toggle" class="theme-toggle">🌙 Dark</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Event Gallery</h1>
+        <p>Explore memorable moments from our events</p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-container">
+        <div class="container">
+            <!-- Filter Options -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" onclick="filterGallery('all')">All</button>
+                <button class="filter-btn" onclick="filterGallery('photos')">📸 Photos</button>
+                <button class="filter-btn" onclick="filterGallery('videos')">🎥 Videos</button>
+                <button class="filter-btn" onclick="filterGallery('technical')">💻 Technical</button>
+                <button class="filter-btn" onclick="filterGallery('nontechnical')">🎨 Non-Technical</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Photo Items -->
+                <div class="gallery-item photos technical" onclick="openModal(this)">
+                    <img src="../assets/images/coding-event-1.jpg" alt="Coding Event">
+                    <div class="gallery-overlay">
+                        <h3>Coding Sprint 2026</h3>
+                        <p>Participants solving algorithmic challenges</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item photos technical" onclick="openModal(this)">
+                    <img src="../assets/images/hackathon-1.jpg" alt="Hackathon">
+                    <div class="gallery-overlay">
+                        <h3>Web Development Challenge</h3>
+                        <p>Building responsive web applications</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item photos nontechnical" onclick="openModal(this)">
+                    <img src="../assets/images/debate-1.jpg" alt="Debate">
+                    <div class="gallery-overlay">
+                        <h3>Debate Competition</h3>
+                        <p>Students engaging in parliamentary debate</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item photos nontechnical" onclick="openModal(this)">
+                    <img src="../assets/images/photography-1.jpg" alt="Photography">
+                    <div class="gallery-overlay">
+                        <h3>Photography Exhibition</h3>
+                        <p>Campus life through the lens</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item photos technical" onclick="openModal(this)">
+                    <img src="../assets/images/app-dev-1.jpg" alt="App Dev">
+                    <div class="gallery-overlay">
+                        <h3>App Development Showcase</h3>
+                        <p>Innovative mobile applications</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item photos nontechnical" onclick="openModal(this)">
+                    <img src="../assets/images/quiz-1.jpg" alt="Quiz">
+                    <div class="gallery-overlay">
+                        <h3>General Quiz Event</h3>
+                        <p>Testing knowledge on various topics</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item photos technical" onclick="openModal(this)">
+                    <img src="../assets/images/workshop-1.jpg" alt="Workshop">
+                    <div class="gallery-overlay">
+                        <h3>Web Development Workshop</h3>
+                        <p>Industry expert training session</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item photos all" onclick="openModal(this)">
+                    <img src="../assets/images/award-ceremony.jpg" alt="Awards">
+                    <div class="gallery-overlay">
+                        <h3>Award Ceremony</h3>
+                        <p>Winners receiving recognition</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Images -->
+    <div id="imageModal" class="modal">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="modalCaption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="registration.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: events@vit.edu.in</p>
+                    <p>Phone: +91-9876543210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Department of IT, Vivekanandha College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/gallery.js"></script>
+</body>
+</html>
